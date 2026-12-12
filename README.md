@@ -5,6 +5,7 @@
 Can graph-based learning screen functionally equivalent transistor topologies before expensive placement and routing, while retaining valuable circuit-design trade-offs?
 
 The goal is to predict physical and electrical design characteristics (area, routability, delay and power) from transistor-net connectivity. Promising candidates would be passed to a constraint-based physical-design solver. A graph transformer is a proposed comparison or extension, not a completed model.
+![alt text](image.png)
 
 ![AOI221 layout visualization](visualizations/AOI221_2_5D_KLayout.png)
 
