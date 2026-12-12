@@ -1,0 +1,5 @@
+candidate_id,swap_XP,swap_XN,switch_logic_pass,spice_verified,pdk,solver_status,routability_label,area_um2,runtime_s,drc_status,lvs_status,notes
+AOI21_00,0,0,1,NOT_RUN,UNSELECTED,NOT_RUN,,,,NOT_RUN,NOT_RUN,Physical measurements pending
+AOI21_01,1,0,1,NOT_RUN,UNSELECTED,NOT_RUN,,,,NOT_RUN,NOT_RUN,Physical measurements pending
+AOI21_02,0,1,1,NOT_RUN,UNSELECTED,NOT_RUN,,,,NOT_RUN,NOT_RUN,Physical measurements pending
+AOI21_03,1,1,1,NOT_RUN,UNSELECTED,NOT_RUN,,,,NOT_RUN,NOT_RUN,Physical measurements pending

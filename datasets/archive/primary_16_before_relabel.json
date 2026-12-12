@@ -1,0 +1,4913 @@
+{
+  "complete": true,
+  "families": {
+    "AOI22": {
+      "candidates": [
+        {
+          "candidate": "AOI22_C00",
+          "cdl": {
+            "path": "AOI22/AOI22_C00/candidate.cdl",
+            "sha256": "8bb4eae392eeecfc2cb01d8bda8abb0edb0776a2ef9f3ec5960a90e66d9c3392"
+          },
+          "fixed_pin_topology_id": "a605511f44b3d7506680107ef730e2d360f6ade23e71f9edbb946c936daea3b9",
+          "pivots": [],
+          "swaps": [],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "AOI22_C01",
+          "cdl": {
+            "path": "AOI22/AOI22_C01/candidate.cdl",
+            "sha256": "d88012b0eae56b7951909d3f87908297557faefaaef0ff8167cb19ababb5112e"
+          },
+          "fixed_pin_topology_id": "3bf979d725155597c18a777304f8a3f18829b0b67758b721fae2b6cd8e8fabad",
+          "pivots": [
+            "net2"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "before_ds": [
+                    "net2",
+                    "VDD"
+                  ],
+                  "device": "MM3"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net2"
+                  ],
+                  "device": "MM2"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VDD"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM1"
+                },
+                {
+                  "after_ds": [
+                    "VDD",
+                    "net2"
+                  ],
+                  "before_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "device": "MM0"
+                }
+              ],
+              "lower_boundary": [
+                "net2"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net2",
+              "upper_boundary": [
+                "net2"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "AOI22_C02",
+          "cdl": {
+            "path": "AOI22/AOI22_C02/candidate.cdl",
+            "sha256": "f1e2c7888011694aefa8b7f865445a9a92214c2f0bbddf0cf351a060ef8415d5"
+          },
+          "fixed_pin_topology_id": "e09c597117a9c6799625b0d609849afb93bc3a598299156ee18b5341491a3dda",
+          "pivots": [
+            "net1"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "ZN",
+                    "net1"
+                  ],
+                  "before_ds": [
+                    "net1",
+                    "VSS"
+                  ],
+                  "device": "MM7"
+                },
+                {
+                  "after_ds": [
+                    "net1",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net1"
+                  ],
+                  "device": "MM6"
+                }
+              ],
+              "lower_boundary": [
+                "net1"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net1",
+              "upper_boundary": [
+                "net1"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "AOI22_C03",
+          "cdl": {
+            "path": "AOI22/AOI22_C03/candidate.cdl",
+            "sha256": "4135040d4520395117c03c38681079105b8c299a4217aea70117b6eb72889644"
+          },
+          "fixed_pin_topology_id": "b35e685c71106da2e343eafcee0a9a718a62e5af836536f0a32a9ecfcf75f48f",
+          "pivots": [
+            "net1",
+            "net2"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "ZN",
+                    "net1"
+                  ],
+                  "before_ds": [
+                    "net1",
+                    "VSS"
+                  ],
+                  "device": "MM7"
+                },
+                {
+                  "after_ds": [
+                    "net1",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net1"
+                  ],
+                  "device": "MM6"
+                }
+              ],
+              "lower_boundary": [
+                "net1"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net1",
+              "upper_boundary": [
+                "net1"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "before_ds": [
+                    "net2",
+                    "VDD"
+                  ],
+                  "device": "MM3"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net2"
+                  ],
+                  "device": "MM2"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VDD"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM1"
+                },
+                {
+                  "after_ds": [
+                    "VDD",
+                    "net2"
+                  ],
+                  "before_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "device": "MM0"
+                }
+              ],
+              "lower_boundary": [
+                "net2"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net2",
+              "upper_boundary": [
+                "net2"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "AOI22_C04",
+          "cdl": {
+            "path": "AOI22/AOI22_C04/candidate.cdl",
+            "sha256": "a4fb663c4730ec527090704e2aa70f05a5631f18536aebc5f65ea0c3f544f508"
+          },
+          "fixed_pin_topology_id": "12f298124bb1b2cb97f71457ee9693c4dd48a0c60211ef98f19ce2b20d0f373d",
+          "pivots": [
+            "net0"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "VSS",
+                    "net0"
+                  ],
+                  "before_ds": [
+                    "net0",
+                    "ZN"
+                  ],
+                  "device": "MM5"
+                },
+                {
+                  "after_ds": [
+                    "net0",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net0"
+                  ],
+                  "device": "MM4"
+                }
+              ],
+              "lower_boundary": [
+                "net0"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net0",
+              "upper_boundary": [
+                "net0"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "AOI22_C05",
+          "cdl": {
+            "path": "AOI22/AOI22_C05/candidate.cdl",
+            "sha256": "219aad3965f9f45165ec72593748ebe4c494a98fa2874487caac8a235d48192b"
+          },
+          "fixed_pin_topology_id": "987380be3151d5b863c2f1b655e2eebce700b26c64107d0be7a35dcfd3e61ae4",
+          "pivots": [
+            "net0",
+            "net2"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "VSS",
+                    "net0"
+                  ],
+                  "before_ds": [
+                    "net0",
+                    "ZN"
+                  ],
+                  "device": "MM5"
+                },
+                {
+                  "after_ds": [
+                    "net0",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net0"
+                  ],
+                  "device": "MM4"
+                }
+              ],
+              "lower_boundary": [
+                "net0"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net0",
+              "upper_boundary": [
+                "net0"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "before_ds": [
+                    "net2",
+                    "VDD"
+                  ],
+                  "device": "MM3"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net2"
+                  ],
+                  "device": "MM2"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VDD"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM1"
+                },
+                {
+                  "after_ds": [
+                    "VDD",
+                    "net2"
+                  ],
+                  "before_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "device": "MM0"
+                }
+              ],
+              "lower_boundary": [
+                "net2"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net2",
+              "upper_boundary": [
+                "net2"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "AOI22_C06",
+          "cdl": {
+            "path": "AOI22/AOI22_C06/candidate.cdl",
+            "sha256": "aaf76a4e490dfa110f07976faa9ca18c35bdcfac114249786a5db693b0ab2487"
+          },
+          "fixed_pin_topology_id": "316af3d1f933f8d76314b9ef9ecce9a56711e9ae4ca2459944a981ef685d2ae0",
+          "pivots": [
+            "net0",
+            "net1"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "VSS",
+                    "net0"
+                  ],
+                  "before_ds": [
+                    "net0",
+                    "ZN"
+                  ],
+                  "device": "MM5"
+                },
+                {
+                  "after_ds": [
+                    "net0",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net0"
+                  ],
+                  "device": "MM4"
+                }
+              ],
+              "lower_boundary": [
+                "net0"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net0",
+              "upper_boundary": [
+                "net0"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "ZN",
+                    "net1"
+                  ],
+                  "before_ds": [
+                    "net1",
+                    "VSS"
+                  ],
+                  "device": "MM7"
+                },
+                {
+                  "after_ds": [
+                    "net1",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net1"
+                  ],
+                  "device": "MM6"
+                }
+              ],
+              "lower_boundary": [
+                "net1"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net1",
+              "upper_boundary": [
+                "net1"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "AOI22_C07",
+          "cdl": {
+            "path": "AOI22/AOI22_C07/candidate.cdl",
+            "sha256": "5c629d96f650b47f275f8a507eaf9009811d92c317e945fce00682cb20087a95"
+          },
+          "fixed_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "pivots": [
+            "net0",
+            "net1",
+            "net2"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "VSS",
+                    "net0"
+                  ],
+                  "before_ds": [
+                    "net0",
+                    "ZN"
+                  ],
+                  "device": "MM5"
+                },
+                {
+                  "after_ds": [
+                    "net0",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net0"
+                  ],
+                  "device": "MM4"
+                }
+              ],
+              "lower_boundary": [
+                "net0"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net0",
+              "upper_boundary": [
+                "net0"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "ZN",
+                    "net1"
+                  ],
+                  "before_ds": [
+                    "net1",
+                    "VSS"
+                  ],
+                  "device": "MM7"
+                },
+                {
+                  "after_ds": [
+                    "net1",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net1"
+                  ],
+                  "device": "MM6"
+                }
+              ],
+              "lower_boundary": [
+                "net1"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net1",
+              "upper_boundary": [
+                "net1"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "before_ds": [
+                    "net2",
+                    "VDD"
+                  ],
+                  "device": "MM3"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net2"
+                  ],
+                  "device": "MM2"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VDD"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM1"
+                },
+                {
+                  "after_ds": [
+                    "VDD",
+                    "net2"
+                  ],
+                  "before_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "device": "MM0"
+                }
+              ],
+              "lower_boundary": [
+                "net2"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net2",
+              "upper_boundary": [
+                "net2"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        }
+      ],
+      "generation": {
+        "attempted_subsets": 8,
+        "eligible_pivots": [
+          "net0",
+          "net1",
+          "net2"
+        ],
+        "invalid_pivots": {},
+        "possible_subsets": 8,
+        "rejected_subsets": []
+      },
+      "realizations": [
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "AOI22/AOI22_C00/solve/layout.pinlayout",
+              "sha256": "699bfd084fdc2c78c1ded7fb234a0b7b2a9cf25b9d40453beab021940b31773d"
+            },
+            "layout.res": {
+              "path": "AOI22/AOI22_C00/solve/layout.res",
+              "sha256": "ce8b33bdf0fbe50f44d4466bcef17f20fff206178e8ae69d094c90de7f71fae2"
+            },
+            "layout.var.gz": {
+              "path": "AOI22/AOI22_C00/solve/layout.var.gz",
+              "sha256": "1674672b675fb693bcf5ce2257641e6ac8b05291ae2fd845f13b063497389586"
+            },
+            "process.json": {
+              "path": "AOI22/AOI22_C00/solve/process.json",
+              "sha256": "098d9aeb0a91c00f2ddbe6885420b34059d4a9647e8435e906ba105cba132ab0"
+            },
+            "solver.log": {
+              "path": "AOI22/AOI22_C00/solve/solver.log",
+              "sha256": "f2f91514ca30064b54b1fde772a7f19760816cb6679d58c6ff847ac8c74c0cb8"
+            }
+          },
+          "best_bound": 7087.0,
+          "candidate": "AOI22_C00",
+          "cpp": null,
+          "fixed_pin_topology_id": "a605511f44b3d7506680107ef730e2d360f6ade23e71f9edbb946c936daea3b9",
+          "modeled_geometry": null,
+          "objective": 7087.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 109
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 22.13144134399772,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 15.5082,
+          "status": "error",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "AOI22/AOI22_C01/solve/layout.pinlayout",
+              "sha256": "668a55973e6e82cd7779054bed207a51d3d399787c2d2db18ac20d9d66155880"
+            },
+            "layout.res": {
+              "path": "AOI22/AOI22_C01/solve/layout.res",
+              "sha256": "97581684491e010db56bcc800614762b0ecabe84c243b3062da3433b2f73362a"
+            },
+            "layout.var.gz": {
+              "path": "AOI22/AOI22_C01/solve/layout.var.gz",
+              "sha256": "0fe4cc484c0785cf692093c931616077d5acead55d54b1995ea4e5e5c24fa0fd"
+            },
+            "process.json": {
+              "path": "AOI22/AOI22_C01/solve/process.json",
+              "sha256": "4234da31293898742e535808aec6e0b4e4c3ce81e52f96709d75f2c66b3549a2"
+            },
+            "solver.log": {
+              "path": "AOI22/AOI22_C01/solve/solver.log",
+              "sha256": "c7fd8a84c6100fb35988a766399935c8ddfa0cd70868a2aba136450759a90ca9"
+            }
+          },
+          "best_bound": 7089.0,
+          "candidate": "AOI22_C01",
+          "cpp": null,
+          "fixed_pin_topology_id": "3bf979d725155597c18a777304f8a3f18829b0b67758b721fae2b6cd8e8fabad",
+          "modeled_geometry": null,
+          "objective": 7089.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 111
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 23.67962338500365,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 17.6745,
+          "status": "error",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "AOI22/AOI22_C02/solve/layout.pinlayout",
+              "sha256": "9720e79c8664e8a8bba458f7676b6849a8bc3e601a49712d19f99ce2ab8f06a5"
+            },
+            "layout.res": {
+              "path": "AOI22/AOI22_C02/solve/layout.res",
+              "sha256": "618e301aa477c69c94fb70a8de4efbe94d9d4639735fc6ee81c6d4b43329d72b"
+            },
+            "layout.var.gz": {
+              "path": "AOI22/AOI22_C02/solve/layout.var.gz",
+              "sha256": "0405463be99e851fd24147a445004bd0da77d7033f4dd4d0caa1cd0ce7d90a61"
+            },
+            "process.json": {
+              "path": "AOI22/AOI22_C02/solve/process.json",
+              "sha256": "cd7d45aee3259147b8040870a301fa64b90a49874e928c0761a48f02a6201ea0"
+            },
+            "solver.log": {
+              "path": "AOI22/AOI22_C02/solve/solver.log",
+              "sha256": "c8ee9631258247928c0461e381933881939c85bd5588c090c0e0c94b49efc13f"
+            }
+          },
+          "best_bound": 7087.0,
+          "candidate": "AOI22_C02",
+          "cpp": null,
+          "fixed_pin_topology_id": "e09c597117a9c6799625b0d609849afb93bc3a598299156ee18b5341491a3dda",
+          "modeled_geometry": null,
+          "objective": 7087.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 109
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 18.452887967003335,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 13.3639,
+          "status": "error",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "AOI22/AOI22_C03/solve/layout.pinlayout",
+              "sha256": "4d5f04d003fdd296c4f38f6f9c5315bc542af4d1765106236a4d46d10314238a"
+            },
+            "layout.res": {
+              "path": "AOI22/AOI22_C03/solve/layout.res",
+              "sha256": "e4519feac13cfbbc245e32d9f680bd0584f45a81001f983f44fe03913c9f8522"
+            },
+            "layout.var.gz": {
+              "path": "AOI22/AOI22_C03/solve/layout.var.gz",
+              "sha256": "26a92cb1bfd570cd17cdc176bcfee91c4fc127fe7956b44fb1d40d54b22eb165"
+            },
+            "process.json": {
+              "path": "AOI22/AOI22_C03/solve/process.json",
+              "sha256": "ca0be5fc82a327e2ad9db80aa9a8072a166e448ac16b6cb6de554eff92edd304"
+            },
+            "solver.log": {
+              "path": "AOI22/AOI22_C03/solve/solver.log",
+              "sha256": "d7dcf9c53d18c297004f9fd4b417ab2c4bc6bbdcd89a23a2aedc9d91171f9f4a"
+            }
+          },
+          "best_bound": 7089.0,
+          "candidate": "AOI22_C03",
+          "cpp": null,
+          "fixed_pin_topology_id": "b35e685c71106da2e343eafcee0a9a718a62e5af836536f0a32a9ecfcf75f48f",
+          "modeled_geometry": null,
+          "objective": 7089.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 111
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 17.53941529999429,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 12.4497,
+          "status": "error",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "AOI22/AOI22_C04/solve/layout.pinlayout",
+              "sha256": "fe3ce1871cb7690f7be82703709f6d18f1dc2eb9e14f633c7f0de3af4b2a78a9"
+            },
+            "layout.res": {
+              "path": "AOI22/AOI22_C04/solve/layout.res",
+              "sha256": "725f4aff063426ee5e2aafed71d4bee79fa51ac62a9476738ca9ab3854d61f16"
+            },
+            "layout.var.gz": {
+              "path": "AOI22/AOI22_C04/solve/layout.var.gz",
+              "sha256": "f6d00aa2009a165f1f136af5006f9946c9ab0fbdbfa44874404dbbfbee1d9e8f"
+            },
+            "process.json": {
+              "path": "AOI22/AOI22_C04/solve/process.json",
+              "sha256": "9a80f69059858a2f412966d34273eec6c0f5bfc799782fc89e179b78f9178d8c"
+            },
+            "solver.log": {
+              "path": "AOI22/AOI22_C04/solve/solver.log",
+              "sha256": "b3f2b1706c5976d4b34eabc0dbcf19eec0bcee78f55362dfe8994948149524a1"
+            }
+          },
+          "best_bound": 7087.0,
+          "candidate": "AOI22_C04",
+          "cpp": null,
+          "fixed_pin_topology_id": "12f298124bb1b2cb97f71457ee9693c4dd48a0c60211ef98f19ce2b20d0f373d",
+          "modeled_geometry": null,
+          "objective": 7087.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 109
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 17.469199548999313,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 12.172,
+          "status": "error",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "AOI22/AOI22_C05/solve/layout.pinlayout",
+              "sha256": "0c3627efd7cf7bb8ccf1f72a109f9ff69a7e5e69a474d5dd68bf49c6dacc2332"
+            },
+            "layout.res": {
+              "path": "AOI22/AOI22_C05/solve/layout.res",
+              "sha256": "fb758cccfca1578c2adbf3cb3cb5f71deb2b679a811ef417a0eb640bbac02893"
+            },
+            "layout.var.gz": {
+              "path": "AOI22/AOI22_C05/solve/layout.var.gz",
+              "sha256": "b1a9588c9d2f64eb9738a3e3dcc4862c07bf24adb2ac7d3b0fd8826298e13450"
+            },
+            "process.json": {
+              "path": "AOI22/AOI22_C05/solve/process.json",
+              "sha256": "0c126eb8d253f28b5ce8d0be925762e50abcc9c5706f4a9eee1ed6480cd773ea"
+            },
+            "solver.log": {
+              "path": "AOI22/AOI22_C05/solve/solver.log",
+              "sha256": "1ecfe63c2b6a12a03b285210b5bd6ea12e16389f5f79c027b9b9967917dacef5"
+            }
+          },
+          "best_bound": 7089.0,
+          "candidate": "AOI22_C05",
+          "cpp": null,
+          "fixed_pin_topology_id": "987380be3151d5b863c2f1b655e2eebce700b26c64107d0be7a35dcfd3e61ae4",
+          "modeled_geometry": null,
+          "objective": 7089.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 111
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 17.999038923997432,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 12.7302,
+          "status": "error",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "AOI22/AOI22_C06/solve/layout.pinlayout",
+              "sha256": "d2d260dece00136d65f11a1dfaedf68a49aa317e2a443c58586fc3acf7156c7c"
+            },
+            "layout.res": {
+              "path": "AOI22/AOI22_C06/solve/layout.res",
+              "sha256": "473db272f4dcda30e8a097a58a08fb8344b1d5721ffd2a16069db6b2101da5e0"
+            },
+            "layout.var.gz": {
+              "path": "AOI22/AOI22_C06/solve/layout.var.gz",
+              "sha256": "9a258d8028abfbb76bade7ca9791cc38a2795638a2f4ffde8b6e5a180a02b6a4"
+            },
+            "process.json": {
+              "path": "AOI22/AOI22_C06/solve/process.json",
+              "sha256": "16a3d029e26e6e25457b270f230738621be32903f5036c2f329ae0ddcf9bd7f8"
+            },
+            "solver.log": {
+              "path": "AOI22/AOI22_C06/solve/solver.log",
+              "sha256": "cd697ef82361545ae0fe92db841312c661ba454fc5b038fc6e5ecc8b316eec66"
+            }
+          },
+          "best_bound": 7087.0,
+          "candidate": "AOI22_C06",
+          "cpp": null,
+          "fixed_pin_topology_id": "316af3d1f933f8d76314b9ef9ecce9a56711e9ae4ca2459944a981ef685d2ae0",
+          "modeled_geometry": null,
+          "objective": 7087.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 109
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 18.029075717000524,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 12.8161,
+          "status": "error",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "AOI22/AOI22_C07/solve/layout.pinlayout",
+              "sha256": "69d574aa4a7872a4788e28c6c24fe4f058e64eae49430b78cd396a4a0afdf057"
+            },
+            "layout.res": {
+              "path": "AOI22/AOI22_C07/solve/layout.res",
+              "sha256": "ea850f77bf174312c91339bbb879fdcac9eaaa38666948787276988e96a6f7b2"
+            },
+            "layout.var.gz": {
+              "path": "AOI22/AOI22_C07/solve/layout.var.gz",
+              "sha256": "ba8e115cfd6968b402c73beb8e23ce175a41076ccbbfcbdb49f8a4a236824cf7"
+            },
+            "process.json": {
+              "path": "AOI22/AOI22_C07/solve/process.json",
+              "sha256": "48712334f97421291bd6a1d2dee2d4c152751ddb5206c128945c955e7c4efff0"
+            },
+            "solver.log": {
+              "path": "AOI22/AOI22_C07/solve/solver.log",
+              "sha256": "7a62021941c8a121c34762c202a7c65ac9a3c9bba0b8397a0cd0282045135704"
+            }
+          },
+          "best_bound": 7089.0,
+          "candidate": "AOI22_C07",
+          "cpp": null,
+          "fixed_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "modeled_geometry": null,
+          "objective": 7089.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 111
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 21.3377560930021,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 16.1995,
+          "status": "error",
+          "symmetric_pin_topology_id": "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627",
+          "via_count": null,
+          "weighted_routing_cost": null
+        }
+      ],
+      "seed": {
+        "path": "AOI22/seed.cdl",
+        "sha256": "caef5e40b49d70d0231eececf56d60d8cd7a2442ac5b9b04fc3090b3d999bb28"
+      },
+      "seed_origin": "input/cdl/PROBE3_2F4T.cdl:AOI22_X1",
+      "solve_plan": [
+        "AOI22_C00",
+        "AOI22_C01",
+        "AOI22_C02",
+        "AOI22_C03",
+        "AOI22_C04",
+        "AOI22_C05",
+        "AOI22_C06",
+        "AOI22_C07"
+      ],
+      "summary": {
+        "fixed_pin_unique": 8,
+        "generated": 8,
+        "routable": 0,
+        "routing_cost_histogram": {},
+        "routing_cost_range": null,
+        "statuses": {
+          "error": 8
+        },
+        "symmetric_pin_unique": 1,
+        "unroutable": 0,
+        "widths_cpp": []
+      },
+      "topology_groups": {
+        "fixed_pin": {
+          "12f298124bb1b2cb97f71457ee9693c4dd48a0c60211ef98f19ce2b20d0f373d": [
+            "AOI22_C04"
+          ],
+          "316af3d1f933f8d76314b9ef9ecce9a56711e9ae4ca2459944a981ef685d2ae0": [
+            "AOI22_C06"
+          ],
+          "3bf979d725155597c18a777304f8a3f18829b0b67758b721fae2b6cd8e8fabad": [
+            "AOI22_C01"
+          ],
+          "987380be3151d5b863c2f1b655e2eebce700b26c64107d0be7a35dcfd3e61ae4": [
+            "AOI22_C05"
+          ],
+          "a605511f44b3d7506680107ef730e2d360f6ade23e71f9edbb946c936daea3b9": [
+            "AOI22_C00"
+          ],
+          "b35e685c71106da2e343eafcee0a9a718a62e5af836536f0a32a9ecfcf75f48f": [
+            "AOI22_C03"
+          ],
+          "e09c597117a9c6799625b0d609849afb93bc3a598299156ee18b5341491a3dda": [
+            "AOI22_C02"
+          ],
+          "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627": [
+            "AOI22_C07"
+          ]
+        },
+        "symmetric_pin": {
+          "f88eef482b84c52d39775926ce920cd45d8002fc52e3e7cbd85b55ed9bc6a627": [
+            "AOI22_C00",
+            "AOI22_C01",
+            "AOI22_C02",
+            "AOI22_C03",
+            "AOI22_C04",
+            "AOI22_C05",
+            "AOI22_C06",
+            "AOI22_C07"
+          ]
+        }
+      }
+    },
+    "OAI22": {
+      "candidates": [
+        {
+          "candidate": "OAI22_C00",
+          "cdl": {
+            "path": "OAI22/OAI22_C00/candidate.cdl",
+            "sha256": "ddd63010835fb5fe12a720f83f8fa395bd19894b75d580221e46b0993f9ba9b2"
+          },
+          "fixed_pin_topology_id": "5eb87e339a8f2bd6da3054f9c501c65918c16aefb2fc15572eecf5b2dfa8df4d",
+          "pivots": [],
+          "swaps": [],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "OAI22_C01",
+          "cdl": {
+            "path": "OAI22/OAI22_C01/candidate.cdl",
+            "sha256": "372ee45fb09a85c775d5f545f93f5ba19f20b002570cc091120746ff9f22c0fc"
+          },
+          "fixed_pin_topology_id": "48b0ac4fc548fa4ac19b352e1e52e5900f1a42d2d8e11e19d7ff53ae2bbf3889",
+          "pivots": [
+            "net9"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "VDD",
+                    "net9"
+                  ],
+                  "before_ds": [
+                    "net9",
+                    "ZN"
+                  ],
+                  "device": "MM4"
+                },
+                {
+                  "after_ds": [
+                    "net9",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net9"
+                  ],
+                  "device": "MM5"
+                }
+              ],
+              "lower_boundary": [
+                "net9"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net9",
+              "upper_boundary": [
+                "net9"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "OAI22_C02",
+          "cdl": {
+            "path": "OAI22/OAI22_C02/candidate.cdl",
+            "sha256": "5d3388c1cd8c08c42607d52237c296a9f50b604a6f0396b8b28859316fbffbd9"
+          },
+          "fixed_pin_topology_id": "afa5e9b506bb7db0dc647793a0a07daba18bbfb5016325d612d87bcffd8b010d",
+          "pivots": [
+            "net8"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "net8",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net8"
+                  ],
+                  "device": "MM7"
+                },
+                {
+                  "after_ds": [
+                    "net8",
+                    "VDD"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net8"
+                  ],
+                  "device": "MM6"
+                }
+              ],
+              "lower_boundary": [
+                "net8"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net8",
+              "upper_boundary": [
+                "net8"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "OAI22_C03",
+          "cdl": {
+            "path": "OAI22/OAI22_C03/candidate.cdl",
+            "sha256": "d6ad2dbca08bce7d433afcf5933d71ddf5060ad00bc44def6d25304f71499226"
+          },
+          "fixed_pin_topology_id": "281d5f41cefb7d61b85dd94f3d58dd1af85480dc3fd5f43b48337190dc3ede1a",
+          "pivots": [
+            "net8",
+            "net9"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "net8",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net8"
+                  ],
+                  "device": "MM7"
+                },
+                {
+                  "after_ds": [
+                    "net8",
+                    "VDD"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net8"
+                  ],
+                  "device": "MM6"
+                }
+              ],
+              "lower_boundary": [
+                "net8"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net8",
+              "upper_boundary": [
+                "net8"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "VDD",
+                    "net9"
+                  ],
+                  "before_ds": [
+                    "net9",
+                    "ZN"
+                  ],
+                  "device": "MM4"
+                },
+                {
+                  "after_ds": [
+                    "net9",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net9"
+                  ],
+                  "device": "MM5"
+                }
+              ],
+              "lower_boundary": [
+                "net9"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net9",
+              "upper_boundary": [
+                "net9"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "OAI22_C04",
+          "cdl": {
+            "path": "OAI22/OAI22_C04/candidate.cdl",
+            "sha256": "b0f8862066f0eb3a7763b57be0326c3ab789a1ff13e4003381bb02c565d73520"
+          },
+          "fixed_pin_topology_id": "54f7f6e43cafc132c70df2c0225f2aa533e8d0aebe7243db6b8b854eb6f0cece",
+          "pivots": [
+            "net2"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net2"
+                  ],
+                  "device": "MM3"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net2"
+                  ],
+                  "device": "MM2"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM0"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM1"
+                }
+              ],
+              "lower_boundary": [
+                "net2"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net2",
+              "upper_boundary": [
+                "net2"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "OAI22_C05",
+          "cdl": {
+            "path": "OAI22/OAI22_C05/candidate.cdl",
+            "sha256": "3d656cc0cc26866ac960fa8e4b1a0b99356ec0dbc988a7c8590930f79fff553b"
+          },
+          "fixed_pin_topology_id": "2674502ce5150a776288c1b1f7b79585cef1d588af14ab7af4d53ffc7c59f878",
+          "pivots": [
+            "net2",
+            "net9"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net2"
+                  ],
+                  "device": "MM3"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net2"
+                  ],
+                  "device": "MM2"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM0"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM1"
+                }
+              ],
+              "lower_boundary": [
+                "net2"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net2",
+              "upper_boundary": [
+                "net2"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "VDD",
+                    "net9"
+                  ],
+                  "before_ds": [
+                    "net9",
+                    "ZN"
+                  ],
+                  "device": "MM4"
+                },
+                {
+                  "after_ds": [
+                    "net9",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net9"
+                  ],
+                  "device": "MM5"
+                }
+              ],
+              "lower_boundary": [
+                "net9"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net9",
+              "upper_boundary": [
+                "net9"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "OAI22_C06",
+          "cdl": {
+            "path": "OAI22/OAI22_C06/candidate.cdl",
+            "sha256": "c4829e0a8b640303a8c47892bf63f94f8301725cd743b4b877f824b41d6a6951"
+          },
+          "fixed_pin_topology_id": "86b284f3fd2d1a71e0b7f9a2cea8783fc16afda8092f2f07422fddb631107fd1",
+          "pivots": [
+            "net2",
+            "net8"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net2"
+                  ],
+                  "device": "MM3"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net2"
+                  ],
+                  "device": "MM2"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM0"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM1"
+                }
+              ],
+              "lower_boundary": [
+                "net2"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net2",
+              "upper_boundary": [
+                "net2"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "net8",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net8"
+                  ],
+                  "device": "MM7"
+                },
+                {
+                  "after_ds": [
+                    "net8",
+                    "VDD"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net8"
+                  ],
+                  "device": "MM6"
+                }
+              ],
+              "lower_boundary": [
+                "net8"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net8",
+              "upper_boundary": [
+                "net8"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        },
+        {
+          "candidate": "OAI22_C07",
+          "cdl": {
+            "path": "OAI22/OAI22_C07/candidate.cdl",
+            "sha256": "2fa3d8de94bf9c399cd5e1844d09d47502b7c7db040e547f8c80b9a5a9b848be"
+          },
+          "fixed_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "pivots": [
+            "net2",
+            "net8",
+            "net9"
+          ],
+          "swaps": [
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net2"
+                  ],
+                  "device": "MM3"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VSS",
+                    "net2"
+                  ],
+                  "device": "MM2"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM0"
+                },
+                {
+                  "after_ds": [
+                    "net2",
+                    "VSS"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net2"
+                  ],
+                  "device": "MM1"
+                }
+              ],
+              "lower_boundary": [
+                "net2"
+              ],
+              "lower_neighbors": [
+                "VSS"
+              ],
+              "model": "nmos_rvt",
+              "nca": "ZN",
+              "ncd": "VSS",
+              "pivot": "net2",
+              "upper_boundary": [
+                "net2"
+              ],
+              "upper_neighbors": [
+                "ZN"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "net8",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net8"
+                  ],
+                  "device": "MM7"
+                },
+                {
+                  "after_ds": [
+                    "net8",
+                    "VDD"
+                  ],
+                  "before_ds": [
+                    "ZN",
+                    "net8"
+                  ],
+                  "device": "MM6"
+                }
+              ],
+              "lower_boundary": [
+                "net8"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net8",
+              "upper_boundary": [
+                "net8"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            },
+            {
+              "changes": [
+                {
+                  "after_ds": [
+                    "VDD",
+                    "net9"
+                  ],
+                  "before_ds": [
+                    "net9",
+                    "ZN"
+                  ],
+                  "device": "MM4"
+                },
+                {
+                  "after_ds": [
+                    "net9",
+                    "ZN"
+                  ],
+                  "before_ds": [
+                    "VDD",
+                    "net9"
+                  ],
+                  "device": "MM5"
+                }
+              ],
+              "lower_boundary": [
+                "net9"
+              ],
+              "lower_neighbors": [
+                "ZN"
+              ],
+              "model": "pmos_rvt",
+              "nca": "VDD",
+              "ncd": "ZN",
+              "pivot": "net9",
+              "upper_boundary": [
+                "net9"
+              ],
+              "upper_neighbors": [
+                "VDD"
+              ]
+            }
+          ],
+          "switch_level": "passed",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "truth_table": [
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": false,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": false,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": false
+              },
+              "output": true
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": false,
+                "B2": true
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": false
+              },
+              "output": false
+            },
+            {
+              "inputs": {
+                "A1": true,
+                "A2": true,
+                "B1": true,
+                "B2": true
+              },
+              "output": false
+            }
+          ]
+        }
+      ],
+      "generation": {
+        "attempted_subsets": 8,
+        "eligible_pivots": [
+          "net2",
+          "net8",
+          "net9"
+        ],
+        "invalid_pivots": {},
+        "possible_subsets": 8,
+        "rejected_subsets": []
+      },
+      "realizations": [
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "OAI22/OAI22_C00/solve/layout.pinlayout",
+              "sha256": "b7c94aca8b1a45e93d9b5159db0ee054a8026d2753f2a3be9667c3832817b19e"
+            },
+            "layout.res": {
+              "path": "OAI22/OAI22_C00/solve/layout.res",
+              "sha256": "8b70fdb845841ac72f9608c504586c328d8a56256be3769d8b62e22625c30e75"
+            },
+            "layout.var.gz": {
+              "path": "OAI22/OAI22_C00/solve/layout.var.gz",
+              "sha256": "809070fea695a3fb3b4c51b34e7a32b15ae78cf57505955769613e0016aaa493"
+            },
+            "process.json": {
+              "path": "OAI22/OAI22_C00/solve/process.json",
+              "sha256": "f2e7755614b21d5a0c5b214a32e135e2751fb1c9686fb61d4e480089bc182013"
+            },
+            "solver.log": {
+              "path": "OAI22/OAI22_C00/solve/solver.log",
+              "sha256": "8cc4ad4841edacf64d741fec1d0d455dc2be96e4ab3a5f472c39041db38f2fcb"
+            }
+          },
+          "best_bound": 7087.0,
+          "candidate": "OAI22_C00",
+          "cpp": null,
+          "fixed_pin_topology_id": "5eb87e339a8f2bd6da3054f9c501c65918c16aefb2fc15572eecf5b2dfa8df4d",
+          "modeled_geometry": null,
+          "objective": 7087.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 109
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 18.73775021700567,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 13.2595,
+          "status": "error",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "OAI22/OAI22_C01/solve/layout.pinlayout",
+              "sha256": "85524fde8eac7f63b62e2f0c24c6862e6b4dd755467bd14e6d5383f5f41e11d2"
+            },
+            "layout.res": {
+              "path": "OAI22/OAI22_C01/solve/layout.res",
+              "sha256": "17022bb6ccaa444c04348c32ac9c8590a22d74d1b388e354c7e17349943c1876"
+            },
+            "layout.var.gz": {
+              "path": "OAI22/OAI22_C01/solve/layout.var.gz",
+              "sha256": "8edbfd284ce8fa6d9c24c79221a2980033819b87c8e922ea6901ec8efe579599"
+            },
+            "process.json": {
+              "path": "OAI22/OAI22_C01/solve/process.json",
+              "sha256": "6dd1fc7e43a3e279bc4c0057348259a01d132ce70e5c80574b6d654608f4d7c5"
+            },
+            "solver.log": {
+              "path": "OAI22/OAI22_C01/solve/solver.log",
+              "sha256": "3d208f44d194ef48a6af2e0eeb97d01f7d77fb9e99d3b28f0652f00e5f81b1a7"
+            }
+          },
+          "best_bound": 7087.0,
+          "candidate": "OAI22_C01",
+          "cpp": null,
+          "fixed_pin_topology_id": "48b0ac4fc548fa4ac19b352e1e52e5900f1a42d2d8e11e19d7ff53ae2bbf3889",
+          "modeled_geometry": null,
+          "objective": 7087.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 109
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 19.94414884300204,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 14.5161,
+          "status": "error",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "OAI22/OAI22_C02/solve/layout.pinlayout",
+              "sha256": "920bf477b5e0ddddd98a8d567ef32ae83863c612bec144b96a5d09625027451a"
+            },
+            "layout.res": {
+              "path": "OAI22/OAI22_C02/solve/layout.res",
+              "sha256": "bca16db0799ffa022379b3f943a449737cad06c9569b0813b7d7d7da54aaf32f"
+            },
+            "layout.var.gz": {
+              "path": "OAI22/OAI22_C02/solve/layout.var.gz",
+              "sha256": "0fc50cdb20b3b1c4a32fc0f7b3fe4a3a84bf43e70c6c67ee233ec088c453c221"
+            },
+            "process.json": {
+              "path": "OAI22/OAI22_C02/solve/process.json",
+              "sha256": "092b140c388ee6cc9b604df3e77f895bbe0f7c7a97c7dac355710f61f5960c8f"
+            },
+            "solver.log": {
+              "path": "OAI22/OAI22_C02/solve/solver.log",
+              "sha256": "c90d529277b16ec59ad1320a59a020cc6bc7ce8a338b21d7ca3bd36b64cbf70d"
+            }
+          },
+          "best_bound": 7087.0,
+          "candidate": "OAI22_C02",
+          "cpp": null,
+          "fixed_pin_topology_id": "afa5e9b506bb7db0dc647793a0a07daba18bbfb5016325d612d87bcffd8b010d",
+          "modeled_geometry": null,
+          "objective": 7087.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 109
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 19.688834009000857,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 14.1856,
+          "status": "error",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "OAI22/OAI22_C03/solve/layout.pinlayout",
+              "sha256": "c51fe68c686f2d37a7b385d400949ec8e82c8310e712733ef96d5d2ec9d82826"
+            },
+            "layout.res": {
+              "path": "OAI22/OAI22_C03/solve/layout.res",
+              "sha256": "7beee0ecd2f8f7a938b5b14f3d7e628156c93d74a0027369a154677192b34b0a"
+            },
+            "layout.var.gz": {
+              "path": "OAI22/OAI22_C03/solve/layout.var.gz",
+              "sha256": "3f7be9d421a046c86783fc814d1016086eaa2cea803e8b9ccabb25e6417aa631"
+            },
+            "process.json": {
+              "path": "OAI22/OAI22_C03/solve/process.json",
+              "sha256": "f8b444f741bb65f2878e1c4664ae6af89d5c799ee5b9c262822296eb93f11cbb"
+            },
+            "solver.log": {
+              "path": "OAI22/OAI22_C03/solve/solver.log",
+              "sha256": "bc3d72b075035361efa4e01bbf5752c7bcddab27b879b54d9394c04a506a23dc"
+            }
+          },
+          "best_bound": 7087.0,
+          "candidate": "OAI22_C03",
+          "cpp": null,
+          "fixed_pin_topology_id": "281d5f41cefb7d61b85dd94f3d58dd1af85480dc3fd5f43b48337190dc3ede1a",
+          "modeled_geometry": null,
+          "objective": 7087.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 109
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 18.339620466998895,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 13.2727,
+          "status": "error",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "OAI22/OAI22_C04/solve/layout.pinlayout",
+              "sha256": "df912bc10d5b98705fc1a3526d5b163eaac6dc7da1e14ce043246585dc225136"
+            },
+            "layout.res": {
+              "path": "OAI22/OAI22_C04/solve/layout.res",
+              "sha256": "b932a46b69d6fed52f5071440410df09e8fdc257c65cf5a7b79746e303b2f7a5"
+            },
+            "layout.var.gz": {
+              "path": "OAI22/OAI22_C04/solve/layout.var.gz",
+              "sha256": "c12d6ad7ac69adaef0f83c225769fe531592c0a749d25a78ea5d688893f8b8a0"
+            },
+            "process.json": {
+              "path": "OAI22/OAI22_C04/solve/process.json",
+              "sha256": "78519619c6593fac10b52003808352bfeb405c2d361efc2e9ca663afb8688f27"
+            },
+            "solver.log": {
+              "path": "OAI22/OAI22_C04/solve/solver.log",
+              "sha256": "5767f042ed8f22c59dbe7c3ba06cd6bd38dd4578769ce6f800170e1d94558ab6"
+            }
+          },
+          "best_bound": 7089.0,
+          "candidate": "OAI22_C04",
+          "cpp": null,
+          "fixed_pin_topology_id": "54f7f6e43cafc132c70df2c0225f2aa533e8d0aebe7243db6b8b854eb6f0cece",
+          "modeled_geometry": null,
+          "objective": 7089.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 111
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 18.310797300997365,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 13.2659,
+          "status": "error",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "OAI22/OAI22_C05/solve/layout.pinlayout",
+              "sha256": "6d4b7fca57dae5c08a1674717cbade592ddb2727d9350de4348356d3c438eb6c"
+            },
+            "layout.res": {
+              "path": "OAI22/OAI22_C05/solve/layout.res",
+              "sha256": "b0b3483076b6d8dda2305db95687c282aea69032a5a9caf23b2a6370487e7af7"
+            },
+            "layout.var.gz": {
+              "path": "OAI22/OAI22_C05/solve/layout.var.gz",
+              "sha256": "6da9a0a4a544f559aa59b7ac83b2e199f50a808375b4183778da1a00f92b8b4e"
+            },
+            "process.json": {
+              "path": "OAI22/OAI22_C05/solve/process.json",
+              "sha256": "bed031ab93cf15f992e7c4bd87d7026ea3e8e01f6b8deb8ba99da5e5141b4d9d"
+            },
+            "solver.log": {
+              "path": "OAI22/OAI22_C05/solve/solver.log",
+              "sha256": "8ed1f90ef15073d572421c8d2240ad24fd286ee3d677d4a92a20961590b7e86a"
+            }
+          },
+          "best_bound": 7089.0,
+          "candidate": "OAI22_C05",
+          "cpp": null,
+          "fixed_pin_topology_id": "2674502ce5150a776288c1b1f7b79585cef1d588af14ab7af4d53ffc7c59f878",
+          "modeled_geometry": null,
+          "objective": 7089.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 111
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 18.158028257996193,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 13.0752,
+          "status": "error",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "OAI22/OAI22_C06/solve/layout.pinlayout",
+              "sha256": "1f57fdaa2c5276422ba04c2c4fe82a880812ef52f0cf992f1eafdb760351be26"
+            },
+            "layout.res": {
+              "path": "OAI22/OAI22_C06/solve/layout.res",
+              "sha256": "2a19413d86ba4758d179290aed7629a9e2fb74ce180f10e05de169a4a43a17ff"
+            },
+            "layout.var.gz": {
+              "path": "OAI22/OAI22_C06/solve/layout.var.gz",
+              "sha256": "6473a27e194d926ffc610ce1ef0093126ce548bbe772c103698b4d36d1279c31"
+            },
+            "process.json": {
+              "path": "OAI22/OAI22_C06/solve/process.json",
+              "sha256": "7553d9cd19172320bf53957c63eff5ff720afb6ff68ada3d4336cf51ab730f2d"
+            },
+            "solver.log": {
+              "path": "OAI22/OAI22_C06/solve/solver.log",
+              "sha256": "e5fcf58a8f051dbef12fd01f3900c97e31b7fba2b110052854a640e72bde8ff3"
+            }
+          },
+          "best_bound": 7089.0,
+          "candidate": "OAI22_C06",
+          "cpp": null,
+          "fixed_pin_topology_id": "86b284f3fd2d1a71e0b7f9a2cea8783fc16afda8092f2f07422fddb631107fd1",
+          "modeled_geometry": null,
+          "objective": 7089.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 111
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 17.99285596700065,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 13.0249,
+          "status": "error",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "via_count": null,
+          "weighted_routing_cost": null
+        },
+        {
+          "absolute_gap": null,
+          "artifacts": {
+            "layout.pinlayout": {
+              "path": "OAI22/OAI22_C07/solve/layout.pinlayout",
+              "sha256": "a54818a9f71e884adc0eb2567e817ad5adebfb0e3ba0e052904c6974f799739c"
+            },
+            "layout.res": {
+              "path": "OAI22/OAI22_C07/solve/layout.res",
+              "sha256": "da724982c506afcf75b51630e0f8b39e3698933bdac675b5335ffda4ca75321f"
+            },
+            "layout.var.gz": {
+              "path": "OAI22/OAI22_C07/solve/layout.var.gz",
+              "sha256": "16ecc7a2e26c33f5dedbdb19b112aac3110fdf55fcb37ff5627fc16f0ab4112a"
+            },
+            "process.json": {
+              "path": "OAI22/OAI22_C07/solve/process.json",
+              "sha256": "3ac8422190d226719a8bdb96aa21e43e6b3be302b0a480fd22849876eb18293b"
+            },
+            "solver.log": {
+              "path": "OAI22/OAI22_C07/solve/solver.log",
+              "sha256": "0e60a7afc0fd7470125f1c6e10160d6e39b59334c887c5f3bebe04a4fd0d77eb"
+            }
+          },
+          "best_bound": 7089.0,
+          "candidate": "OAI22_C07",
+          "cpp": null,
+          "fixed_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "modeled_geometry": null,
+          "objective": 7089.0,
+          "objective_components": {
+            "cpp": 7,
+            "db_placement": 18,
+            "gate_sharing": 4,
+            "lisd_sharing": 0,
+            "top_layer_usage": 0,
+            "weighted_wirelength": 111
+          },
+          "physical_verification": {
+            "drc": "not_run",
+            "lvs": "not_run"
+          },
+          "process_exit_code": 0,
+          "reason": "Result geometry disagrees with the CPP objective or technology setup",
+          "routing_metrics": null,
+          "runtime_s": 17.84660029999941,
+          "solver_feasible": null,
+          "solver_status": "OPTIMAL",
+          "solver_version": "9.15.6755",
+          "solver_wall_time_s": 12.7718,
+          "status": "error",
+          "symmetric_pin_topology_id": "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666",
+          "via_count": null,
+          "weighted_routing_cost": null
+        }
+      ],
+      "seed": {
+        "path": "OAI22/seed.cdl",
+        "sha256": "595e81b01ae6e163bdde045f53e38f697b89310bad52bc770127fece6efd799d"
+      },
+      "seed_origin": "input/cdl/PROBE3_2F4T.cdl:OAI22_X1",
+      "solve_plan": [
+        "OAI22_C00",
+        "OAI22_C01",
+        "OAI22_C02",
+        "OAI22_C03",
+        "OAI22_C04",
+        "OAI22_C05",
+        "OAI22_C06",
+        "OAI22_C07"
+      ],
+      "summary": {
+        "fixed_pin_unique": 8,
+        "generated": 8,
+        "routable": 0,
+        "routing_cost_histogram": {},
+        "routing_cost_range": null,
+        "statuses": {
+          "error": 8
+        },
+        "symmetric_pin_unique": 1,
+        "unroutable": 0,
+        "widths_cpp": []
+      },
+      "topology_groups": {
+        "fixed_pin": {
+          "2674502ce5150a776288c1b1f7b79585cef1d588af14ab7af4d53ffc7c59f878": [
+            "OAI22_C05"
+          ],
+          "281d5f41cefb7d61b85dd94f3d58dd1af85480dc3fd5f43b48337190dc3ede1a": [
+            "OAI22_C03"
+          ],
+          "48b0ac4fc548fa4ac19b352e1e52e5900f1a42d2d8e11e19d7ff53ae2bbf3889": [
+            "OAI22_C01"
+          ],
+          "54f7f6e43cafc132c70df2c0225f2aa533e8d0aebe7243db6b8b854eb6f0cece": [
+            "OAI22_C04"
+          ],
+          "5eb87e339a8f2bd6da3054f9c501c65918c16aefb2fc15572eecf5b2dfa8df4d": [
+            "OAI22_C00"
+          ],
+          "86b284f3fd2d1a71e0b7f9a2cea8783fc16afda8092f2f07422fddb631107fd1": [
+            "OAI22_C06"
+          ],
+          "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666": [
+            "OAI22_C07"
+          ],
+          "afa5e9b506bb7db0dc647793a0a07daba18bbfb5016325d612d87bcffd8b010d": [
+            "OAI22_C02"
+          ]
+        },
+        "symmetric_pin": {
+          "8c675050d2db92719759675fbc932e9c4fec9e492faeadecec455623faafa666": [
+            "OAI22_C00",
+            "OAI22_C01",
+            "OAI22_C02",
+            "OAI22_C03",
+            "OAI22_C04",
+            "OAI22_C05",
+            "OAI22_C06",
+            "OAI22_C07"
+          ]
+        }
+      }
+    }
+  },
+  "has_errors": true,
+  "mode": "solve",
+  "provenance": {
+    "base_config_sha256": "4642f901629920af0c2c1275b23a2379a4ad994f4457ee039d5ebfc90c38744f",
+    "checkout_commit": "8a5050e726ca9160bb5fb11c1214852f5c78cc4d",
+    "config": {
+      "path": "config.json",
+      "sha256": "7124fa8f5310cfb0ff8905aeadeb2463b65fa35cd17415ad3096d93a658be78c"
+    },
+    "docker": {
+      "container": "cpcell",
+      "cpus": 10,
+      "image_id": "sha256:f72a86806f92fe13a49f49aeca1db0b19ea5cf4a0470b842a01b0e14314945b8",
+      "packages": {
+        "absl-py": "2.5.1",
+        "cloudpickle": "3.1.3",
+        "contourpy": "1.3.2",
+        "cycler": "0.12.1",
+        "fonttools": "4.65.0",
+        "immutabledict": "4.3.1",
+        "joblib": "1.6.0",
+        "kiwisolver": "1.5.1",
+        "klayout": "0.30.14",
+        "matplotlib": "3.10.9",
+        "networkx": "3.4.2",
+        "numpy": "2.2.6",
+        "ortools": "9.15.6755",
+        "packaging": "26.3",
+        "pandas": "2.3.3",
+        "pillow": "12.3.0",
+        "pip": "23.0.1",
+        "protobuf": "6.33.6",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "3.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.15.3",
+        "setuptools": "79.0.1",
+        "six": "1.17.0",
+        "threadpoolctl": "3.8.0",
+        "typing_extensions": "4.16.0",
+        "tzdata": "2026.6",
+        "wheel": "0.46.3"
+      },
+      "platform": "Linux-7.0.14-linuxkit-x86_64-with-glibc2.36",
+      "python": "3.10.22 (main, Oct  6 2026, 04:43:19) [GCC 12.2.0]"
+    },
+    "height_config": "SH",
+    "layer": {
+      "path": "technology.layer",
+      "sha256": "b2b5a7552b6c60642db4ca8c60dc88aab3fc04eacad737a40073773d15c721e6"
+    },
+    "library_sha256": "ad9087f534ee3eabf4b679f094ca444f1b525b80ef7ee3579ede8318d5fa2028",
+    "mode": "spnr",
+    "pipeline_sha256": {
+      "evaluate.py": "833e8b2d6368beb0744e5dc816894d7447fd53f108fbba4665aa17be4b32a037",
+      "topology_permutator.py": "9b75a50b69446bf61bcc003f28481867620b55a44e29b057b894ac257fb6aad9"
+    },
+    "process_budget_s": 80,
+    "solver_budget_s": 20,
+    "source_sha256": {
+      "src/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/core/accelerate.py": "b703a17de971b8a8619907a47c68d97455094ee1c7aee73b6cfffb1a3efd993e",
+      "src/core/finfet.py": "329b289bb9724ab2945dd279e89be3b7a1c5a1e02934202ce2372cfc80cec5d4",
+      "src/core/inject.py": "b245298947372d65cd97e8b586b0cf3cbb4ae694a7c7797935735a8550fcf0b9",
+      "src/core/metal_rule.py": "890d4b6ba12e954d2befcff62bcb0da47411854081a844247db381be510579dc",
+      "src/core/objective.py": "8b75d61959d706e520eb54a62f615887fdd85771dd36809c38bfb2233b2747b4",
+      "src/core/pin.py": "42c58b385395996d3e27a55ad9d045fdb46c12e04c9f8b8505b619b1abf5ccdb",
+      "src/core/placement.py": "fcc767e610976b2853b928b765ee7ea6b94a7d73c4992375ca84b3d0946b3cde",
+      "src/core/routing.py": "7de6dd0e16374275fe710f028a99aa4599ce904762ba3fab441523107396f6e4",
+      "src/core/via_rule.py": "83731753a2d87faf0ec76de62700f66580f768c2259f9109497a27366644ee17",
+      "src/gds/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/gds/gds_FinFET_SH.py": "5d0bd31353470d423dd69b734d022746677b3da8ed860adf7326625b53fc68bc",
+      "src/main.py": "dc97e7fbe9062c9c9d88b97e9483e899a2ed83b9848e1536b1945fb340b796a3",
+      "src/solve/CPLOG.py": "b0642cca34fe1d49978022b761b9875b37756829c8d57d6005014c7271c3ae3e",
+      "src/solve/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/solve/graph.py": "a3d2d25dd6bcdba74311f0355d93902eff3bf13272a5d404741d04a60b45c572",
+      "src/solve/variable.py": "11ace2571f10e75642cc1704c1a9e3a7553151f7978380baec49e0ebde84b707",
+      "src/tech/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/tech/tech.py": "9b4743916534bd5fb39928e7bdd916ae541c1593904be37e21cbf3d2182a1dba",
+      "src/utility/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/utility/config.py": "b61e13c82fcd67eae9db2f3d429c3897d0e8c8eaaeb393d7063f198c3e13a4c3",
+      "src/utility/entity.py": "e7fa0e6b27064848f12306ae5d9a2f3599b2de56a514fb8c6c8510355e4b147f",
+      "src/utility/genLEF.py": "c48244b5d18c1599d114a794431da77bbd2db582a52b29183bf9a47069206d63",
+      "src/utility/relocatePin.py": "0419d60a85b36162d51c209f15a9203fb159f4d12c37328530688b1598049c26",
+      "src/utility/util.py": "5d554a2cfd5ef2319052281141e6d2e27683d9790b9b596cc10bc3781fa94a35",
+      "src/visual/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/visual/visualize_FinFET_4T.py": "b0ba55627fe336d94d31adfc38c6e6e179f67b891561b1cac0cc2fe8bc601cda"
+    },
+    "tech": "FinFET",
+    "technology": "PROBE3_FinFET_2F_4T_4530OF0",
+    "tracks": 4
+  },
+  "schema_version": 1
+}

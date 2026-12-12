@@ -1,0 +1,5 @@
+# Pilot Python dependencies; exact historical version info in results.json.
+numpy
+matplotlib
+scikit-learn
+torch

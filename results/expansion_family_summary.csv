@@ -1,0 +1,13 @@
+family,candidates,symmetry_classes,feasible,infeasible,unknown,widths_cpp,routing_cost_min,routing_cost_max
+NAND2,2,1,2,0,0,3,53,53
+NAND3,5,1,5,0,0,4,67,67
+NAND4,13,1,13,0,0,5,92,92
+NOR2,2,1,2,0,0,3,52,52
+NOR3,5,1,5,0,0,4,67,67
+NOR4,13,1,13,0,0,5,92,92
+OAI21,4,2,4,0,0,4,86,89
+AOI31,10,2,10,0,0,5,99,111
+OAI31,10,2,10,0,0,5,100,114
+OAI221,20,3,20,0,0,6;7,145,154
+AOI32,20,2,17,0,3,6,123,182
+OAI32,20,2,20,0,0,6;7,126,184

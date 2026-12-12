@@ -1,0 +1,160 @@
+NAND2: {'generated': 2, 'fixed_pin_unique': 2, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NAND3: {'generated': 5, 'fixed_pin_unique': 5, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NAND4: {'generated': 13, 'fixed_pin_unique': 13, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NOR2: {'generated': 2, 'fixed_pin_unique': 2, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NOR3: {'generated': 5, 'fixed_pin_unique': 5, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NOR4: {'generated': 13, 'fixed_pin_unique': 13, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+OAI21: {'generated': 4, 'fixed_pin_unique': 4, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+AOI31: {'generated': 10, 'fixed_pin_unique': 10, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+OAI31: {'generated': 10, 'fixed_pin_unique': 10, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+OAI221: {'generated': 20, 'fixed_pin_unique': 20, 'symmetric_pin_unique': 3, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+AOI32: {'generated': 20, 'fixed_pin_unique': 20, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+OAI32: {'generated': 20, 'fixed_pin_unique': 20, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NAND2: {'generated': 2, 'fixed_pin_unique': 2, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NAND2_C00: optimal width_CPP=3 W=53 vias=7
+NAND2_C01: optimal width_CPP=3 W=53 vias=7
+NAND2 evaluated: {'generated': 2, 'fixed_pin_unique': 2, 'symmetric_pin_unique': 1, 'routable': 2, 'unroutable': 0, 'statuses': {'optimal': 2}, 'widths_cpp': [3], 'routing_cost_range': [53, 53], 'routing_cost_histogram': {53: 2}}
+NAND3: {'generated': 5, 'fixed_pin_unique': 5, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NAND3_C00: optimal width_CPP=4 W=67 vias=9
+NAND3_C01: optimal width_CPP=4 W=67 vias=9
+NAND3_C02: optimal width_CPP=4 W=67 vias=9
+NAND3_C03: optimal width_CPP=4 W=67 vias=9
+NAND3_C04: optimal width_CPP=4 W=67 vias=9
+NAND3 evaluated: {'generated': 5, 'fixed_pin_unique': 5, 'symmetric_pin_unique': 1, 'routable': 5, 'unroutable': 0, 'statuses': {'optimal': 5}, 'widths_cpp': [4], 'routing_cost_range': [67, 67], 'routing_cost_histogram': {67: 5}}
+NAND4: {'generated': 13, 'fixed_pin_unique': 13, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NAND4_C00: optimal width_CPP=5 W=92 vias=12
+NAND4_C01: optimal width_CPP=5 W=92 vias=12
+NAND4_C02: optimal width_CPP=5 W=92 vias=12
+NAND4_C03: optimal width_CPP=5 W=92 vias=12
+NAND4_C04: optimal width_CPP=5 W=92 vias=12
+NAND4_C05: optimal width_CPP=5 W=92 vias=12
+NAND4_C06: optimal width_CPP=5 W=92 vias=12
+NAND4_C07: optimal width_CPP=5 W=92 vias=12
+NAND4_C08: optimal width_CPP=5 W=92 vias=12
+NAND4_C09: optimal width_CPP=5 W=92 vias=12
+NAND4_C10: optimal width_CPP=5 W=92 vias=12
+NAND4_C11: optimal width_CPP=5 W=92 vias=12
+NAND4_C12: optimal width_CPP=5 W=92 vias=12
+NAND4 evaluated: {'generated': 13, 'fixed_pin_unique': 13, 'symmetric_pin_unique': 1, 'routable': 13, 'unroutable': 0, 'statuses': {'optimal': 13}, 'widths_cpp': [5], 'routing_cost_range': [92, 92], 'routing_cost_histogram': {92: 13}}
+NOR2: {'generated': 2, 'fixed_pin_unique': 2, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NOR2_C00: optimal width_CPP=3 W=52 vias=7
+NOR2_C01: optimal width_CPP=3 W=52 vias=7
+NOR2 evaluated: {'generated': 2, 'fixed_pin_unique': 2, 'symmetric_pin_unique': 1, 'routable': 2, 'unroutable': 0, 'statuses': {'optimal': 2}, 'widths_cpp': [3], 'routing_cost_range': [52, 52], 'routing_cost_histogram': {52: 2}}
+NOR3: {'generated': 5, 'fixed_pin_unique': 5, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NOR3_C00: optimal width_CPP=4 W=67 vias=9
+NOR3_C01: optimal width_CPP=4 W=67 vias=9
+NOR3_C02: optimal width_CPP=4 W=67 vias=9
+NOR3_C03: optimal width_CPP=4 W=67 vias=9
+NOR3_C04: optimal width_CPP=4 W=67 vias=9
+NOR3 evaluated: {'generated': 5, 'fixed_pin_unique': 5, 'symmetric_pin_unique': 1, 'routable': 5, 'unroutable': 0, 'statuses': {'optimal': 5}, 'widths_cpp': [4], 'routing_cost_range': [67, 67], 'routing_cost_histogram': {67: 5}}
+NOR4: {'generated': 13, 'fixed_pin_unique': 13, 'symmetric_pin_unique': 1, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+NOR4_C00: optimal width_CPP=5 W=92 vias=12
+NOR4_C01: optimal width_CPP=5 W=92 vias=12
+NOR4_C02: optimal width_CPP=5 W=92 vias=12
+NOR4_C03: optimal width_CPP=5 W=92 vias=12
+NOR4_C04: optimal width_CPP=5 W=92 vias=12
+NOR4_C05: optimal width_CPP=5 W=92 vias=12
+NOR4_C06: optimal width_CPP=5 W=92 vias=12
+NOR4_C07: optimal width_CPP=5 W=92 vias=12
+NOR4_C08: optimal width_CPP=5 W=92 vias=12
+NOR4_C09: optimal width_CPP=5 W=92 vias=12
+NOR4_C10: optimal width_CPP=5 W=92 vias=12
+NOR4_C11: optimal width_CPP=5 W=92 vias=12
+NOR4_C12: optimal width_CPP=5 W=92 vias=12
+NOR4 evaluated: {'generated': 13, 'fixed_pin_unique': 13, 'symmetric_pin_unique': 1, 'routable': 13, 'unroutable': 0, 'statuses': {'optimal': 13}, 'widths_cpp': [5], 'routing_cost_range': [92, 92], 'routing_cost_histogram': {92: 13}}
+OAI21: {'generated': 4, 'fixed_pin_unique': 4, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+OAI21_C00: optimal width_CPP=4 W=86 vias=12
+OAI21_C01: optimal width_CPP=4 W=86 vias=12
+OAI21_C02: optimal width_CPP=4 W=88 vias=12
+OAI21_C03: optimal width_CPP=4 W=89 vias=11
+OAI21 evaluated: {'generated': 4, 'fixed_pin_unique': 4, 'symmetric_pin_unique': 2, 'routable': 4, 'unroutable': 0, 'statuses': {'optimal': 4}, 'widths_cpp': [4], 'routing_cost_range': [86, 89], 'routing_cost_histogram': {86: 2, 88: 1, 89: 1}}
+AOI31: {'generated': 10, 'fixed_pin_unique': 10, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+AOI31_C00: optimal width_CPP=5 W=99 vias=14
+AOI31_C01: optimal width_CPP=5 W=111 vias=15
+AOI31_C02: optimal width_CPP=5 W=99 vias=14
+AOI31_C03: optimal width_CPP=5 W=111 vias=15
+AOI31_C04: optimal width_CPP=5 W=99 vias=14
+AOI31_C05: optimal width_CPP=5 W=111 vias=15
+AOI31_C06: optimal width_CPP=5 W=99 vias=14
+AOI31_C07: optimal width_CPP=5 W=111 vias=15
+AOI31_C08: optimal width_CPP=5 W=99 vias=14
+AOI31_C09: optimal width_CPP=5 W=111 vias=15
+AOI31 evaluated: {'generated': 10, 'fixed_pin_unique': 10, 'symmetric_pin_unique': 2, 'routable': 10, 'unroutable': 0, 'statuses': {'optimal': 10}, 'widths_cpp': [5], 'routing_cost_range': [99, 111], 'routing_cost_histogram': {99: 5, 111: 5}}
+OAI31: {'generated': 10, 'fixed_pin_unique': 10, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+OAI31_C00: optimal width_CPP=5 W=114 vias=15
+OAI31_C01: optimal width_CPP=5 W=114 vias=15
+OAI31_C02: optimal width_CPP=5 W=114 vias=15
+OAI31_C03: optimal width_CPP=5 W=114 vias=15
+OAI31_C04: optimal width_CPP=5 W=100 vias=14
+OAI31_C05: optimal width_CPP=5 W=100 vias=14
+OAI31_C06: optimal width_CPP=5 W=100 vias=14
+OAI31_C07: optimal width_CPP=5 W=100 vias=14
+OAI31_C08: optimal width_CPP=5 W=114 vias=15
+OAI31_C09: optimal width_CPP=5 W=100 vias=14
+OAI31 evaluated: {'generated': 10, 'fixed_pin_unique': 10, 'symmetric_pin_unique': 2, 'routable': 10, 'unroutable': 0, 'statuses': {'optimal': 10}, 'widths_cpp': [5], 'routing_cost_range': [100, 114], 'routing_cost_histogram': {100: 5, 114: 5}}
+OAI221: {'generated': 20, 'fixed_pin_unique': 20, 'symmetric_pin_unique': 3, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+OAI221_C00: optimal width_CPP=7 W=152 vias=19
+OAI221_C01: optimal width_CPP=7 W=152 vias=19
+OAI221_C02: optimal width_CPP=7 W=152 vias=19
+OAI221_C03: feasible width_CPP=7 W=152 vias=19
+OAI221_C04: optimal width_CPP=6 W=145 vias=19
+OAI221_C05: optimal width_CPP=6 W=145 vias=19
+OAI221_C06: optimal width_CPP=6 W=145 vias=19
+OAI221_C07: optimal width_CPP=6 W=145 vias=19
+OAI221_C08: optimal width_CPP=7 W=154 vias=19
+OAI221_C09: feasible width_CPP=7 W=154 vias=19
+OAI221_C10: optimal width_CPP=7 W=154 vias=19
+OAI221_C11: optimal width_CPP=7 W=154 vias=19
+OAI221_C12: optimal width_CPP=6 W=145 vias=19
+OAI221_C13: optimal width_CPP=6 W=145 vias=19
+OAI221_C14: optimal width_CPP=6 W=145 vias=19
+OAI221_C15: optimal width_CPP=6 W=145 vias=19
+OAI221_C16: optimal width_CPP=7 W=147 vias=18
+OAI221_C17: feasible width_CPP=7 W=148 vias=18
+OAI221_C18: feasible width_CPP=7 W=149 vias=18
+OAI221_C19: feasible width_CPP=7 W=148 vias=18
+OAI221 evaluated: {'generated': 20, 'fixed_pin_unique': 20, 'symmetric_pin_unique': 3, 'routable': 20, 'unroutable': 0, 'statuses': {'optimal': 15, 'feasible': 5}, 'widths_cpp': [6, 7], 'routing_cost_range': [145, 154], 'routing_cost_histogram': {145: 8, 147: 1, 148: 2, 149: 1, 152: 4, 154: 4}}
+AOI32: {'generated': 20, 'fixed_pin_unique': 20, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+AOI32_C00: optimal width_CPP=6 W=123 vias=17
+AOI32_C01: optimal width_CPP=6 W=136 vias=18
+AOI32_C02: optimal width_CPP=6 W=123 vias=17
+AOI32_C03: optimal width_CPP=6 W=136 vias=18
+AOI32_C04: optimal width_CPP=6 W=123 vias=17
+AOI32_C05: optimal width_CPP=6 W=136 vias=18
+AOI32_C06: timeout width_CPP=None W=None vias=None (Solver returned UNKNOWN at its time limit)
+AOI32_C07: timeout width_CPP=None W=None vias=None (Solver returned UNKNOWN at its time limit)
+AOI32_C08: feasible width_CPP=6 W=125 vias=17
+AOI32_C09: feasible width_CPP=6 W=136 vias=18
+AOI32_C10: feasible width_CPP=6 W=182 vias=23
+AOI32_C11: timeout width_CPP=None W=None vias=None (Solver returned UNKNOWN at its time limit)
+AOI32_C12: feasible width_CPP=6 W=123 vias=17
+AOI32_C13: feasible width_CPP=6 W=139 vias=18
+AOI32_C14: feasible width_CPP=6 W=141 vias=19
+AOI32_C15: feasible width_CPP=6 W=148 vias=18
+AOI32_C16: feasible width_CPP=6 W=123 vias=17
+AOI32_C17: feasible width_CPP=6 W=136 vias=18
+AOI32_C18: feasible width_CPP=6 W=125 vias=17
+AOI32_C19: feasible width_CPP=6 W=138 vias=18
+AOI32 evaluated: {'generated': 20, 'fixed_pin_unique': 20, 'symmetric_pin_unique': 2, 'routable': 17, 'unroutable': 0, 'statuses': {'optimal': 6, 'timeout': 3, 'feasible': 11}, 'widths_cpp': [6], 'routing_cost_range': [123, 182], 'routing_cost_histogram': {123: 5, 125: 2, 136: 5, 138: 1, 139: 1, 141: 1, 148: 1, 182: 1}}
+OAI32: {'generated': 20, 'fixed_pin_unique': 20, 'symmetric_pin_unique': 2, 'routable': 0, 'unroutable': 0, 'statuses': {}, 'widths_cpp': [], 'routing_cost_range': None, 'routing_cost_histogram': {}}
+OAI32_C00: feasible width_CPP=7 W=158 vias=20
+OAI32_C01: feasible width_CPP=6 W=145 vias=18
+OAI32_C02: feasible width_CPP=6 W=145 vias=18
+OAI32_C03: feasible width_CPP=6 W=149 vias=18
+OAI32_C04: feasible width_CPP=6 W=139 vias=18
+OAI32_C05: feasible width_CPP=6 W=139 vias=18
+OAI32_C06: feasible width_CPP=6 W=140 vias=18
+OAI32_C07: feasible width_CPP=6 W=162 vias=18
+OAI32_C08: feasible width_CPP=6 W=126 vias=17
+OAI32_C09: feasible width_CPP=7 W=184 vias=23
+OAI32_C10: feasible width_CPP=6 W=126 vias=17
+OAI32_C11: feasible width_CPP=6 W=126 vias=17
+OAI32_C12: feasible width_CPP=6 W=126 vias=17
+OAI32_C13: feasible width_CPP=6 W=147 vias=18
+OAI32_C14: feasible width_CPP=6 W=126 vias=17
+OAI32_C15: feasible width_CPP=6 W=126 vias=17
+OAI32_C16: feasible width_CPP=6 W=146 vias=18
+OAI32_C17: feasible width_CPP=6 W=149 vias=18
+OAI32_C18: feasible width_CPP=6 W=126 vias=17
+OAI32_C19: feasible width_CPP=6 W=126 vias=17
+OAI32 evaluated: {'generated': 20, 'fixed_pin_unique': 20, 'symmetric_pin_unique': 2, 'routable': 20, 'unroutable': 0, 'statuses': {'feasible': 20}, 'widths_cpp': [6, 7], 'routing_cost_range': [126, 184], 'routing_cost_histogram': {126: 8, 139: 2, 140: 1, 145: 2, 146: 1, 147: 1, 149: 2, 158: 1, 162: 1, 184: 1}}

@@ -1,0 +1,5 @@
+# Architecture experiments — planned
+
+Compare message-passing depth and hidden width with fixed, function-grouped validation splits, identical training budgets and seeds. A provisional search range is 1–5 layers and hidden widths 8, 16 and 32. Measure graph distances and model parameter counts, but do not equate diameter with optimal depth. Graph-level pooling can aggregate all nodes without requiring each node to receive all other nodes' messages. Compare a standalone GNN and a global-attention extension only if the latter is implemented and its computational cost measured.
+
+Planned area head: discrete width classes (3–7 CPP in observed data), with cross-entropy; routing cost regression as a separate target. Future feasibility, delay and power heads require suitable labels. Define out-of-range handling for new cell sizes. Compare against simple baselines and reserve a test set for final evaluation. The pilot's two numerical regression targets are a historical baseline, not this proposed architecture.

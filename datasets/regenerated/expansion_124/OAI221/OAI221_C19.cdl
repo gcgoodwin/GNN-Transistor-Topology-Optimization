@@ -1,0 +1,12 @@
+.SUBCKT OAI221_C19 A1 A2 B1 B2 C VDD VSS ZN
+MM0 ng1 A1 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM1 ng1 A2 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM2 ng2 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM3 ng2 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM4 ZN C ng1 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM5 ZN A1 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM6 pb0_1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+MM7 ZN B1 pb1_1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM8 pb1_1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+MM9 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+.ENDS

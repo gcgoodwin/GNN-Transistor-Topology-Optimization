@@ -1,0 +1,10 @@
+.SUBCKT AOI211_C02 A1 A2 B C VDD VSS ZN
+MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM4 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM5 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM6 pg1 B VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+MM7 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2
+.ENDS

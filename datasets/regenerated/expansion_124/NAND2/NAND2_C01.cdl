@@ -1,0 +1,6 @@
+.SUBCKT NAND2_C01 A B VDD VSS ZN
+MM0 nb0_1 A VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM1 ZN B nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM2 ZN A VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+MM3 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+.ENDS

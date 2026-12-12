@@ -1,0 +1,12 @@
+.SUBCKT OAI32_C13 A1 A2 A3 B1 B2 VDD VSS ZN
+MM0 ng1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM1 ng1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM2 ng1 A3 VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM3 ZN B1 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM4 ZN B2 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM5 pb0_2 A1 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM6 pb0_1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+MM7 ZN A3 pb0_2 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM8 ZN B1 pb1_1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM9 pb1_1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+.ENDS

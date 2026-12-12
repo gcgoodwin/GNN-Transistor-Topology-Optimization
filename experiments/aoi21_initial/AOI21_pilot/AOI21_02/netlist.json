@@ -1,0 +1,44 @@
+[
+  {
+    "name": "P1",
+    "kind": "PMOS",
+    "G": "A",
+    "S": "VDD",
+    "D": "XP"
+  },
+  {
+    "name": "P2",
+    "kind": "PMOS",
+    "G": "B",
+    "S": "VDD",
+    "D": "XP"
+  },
+  {
+    "name": "P3",
+    "kind": "PMOS",
+    "G": "C",
+    "S": "XP",
+    "D": "Y"
+  },
+  {
+    "name": "N1",
+    "kind": "NMOS",
+    "G": "A",
+    "S": "GND",
+    "D": "XN"
+  },
+  {
+    "name": "N2",
+    "kind": "NMOS",
+    "G": "B",
+    "S": "XN",
+    "D": "Y"
+  },
+  {
+    "name": "N3",
+    "kind": "NMOS",
+    "G": "C",
+    "S": "GND",
+    "D": "Y"
+  }
+]

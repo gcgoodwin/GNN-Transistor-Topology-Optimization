@@ -1,0 +1,10 @@
+.SUBCKT AOI31_C05 A1 A2 A3 B VDD VSS ZN
+MM0 nb0_1 A1 nb0_2 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM2 nb0_2 A3 VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM3 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM4 ZN A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM5 ZN A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM6 ZN A3 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM7 pg1 B VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+.ENDS

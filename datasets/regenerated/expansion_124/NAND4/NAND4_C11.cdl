@@ -1,0 +1,10 @@
+.SUBCKT NAND4_C11 A B C D VDD VSS ZN
+MM0 nb0_1 A nb0_2 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM1 nb0_3 B VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM2 ZN C nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM3 nb0_2 D nb0_3 VSS nmos_rvt w=46.00n l=16n nfin=2
+MM4 ZN A VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+MM5 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+MM6 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+MM7 ZN D VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+.ENDS

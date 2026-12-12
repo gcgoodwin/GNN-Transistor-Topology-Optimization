@@ -1,0 +1,8 @@
+.SUBCKT NOR3_C04 A B C VDD VSS ZN
+MM0 ZN A VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM1 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM2 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2
+MM3 pb0_2 A pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM4 ZN B pb0_2 VDD pmos_rvt w=46.00n l=16n nfin=2
+MM5 pb0_1 C VDD VDD pmos_rvt w=46.00n l=16n nfin=2
+.ENDS

@@ -1,0 +1,922 @@
+[
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C00",
+    "id": "9e3a7bc95c1bc4a5396595ea3db9a82c538f9c0d97d1f716609f6944cd3c3035",
+    "symmetry": "1dc2d8edeacdaac91f2c42237e956fcd99a2562c13980ae5c709a47f3b0f973d",
+    "status": "optimal",
+    "y": [
+      5,
+      97
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 B pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C01",
+    "id": "882ad06598f887e51220bfb0ce55b29e8247cf3b92ceefe99b5ab2cd38313eb5",
+    "symmetry": "1dc2d8edeacdaac91f2c42237e956fcd99a2562c13980ae5c709a47f3b0f973d",
+    "status": "optimal",
+    "y": [
+      5,
+      97
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C02",
+    "id": "152ffda9ab0eab381e6e97fdc98cdfd51fe17095e9c8f1197635ca6dcf0d4b3e",
+    "symmetry": "8d182a738a1c5d3cacc12972706c597e71ebe8b943aa33a1cc34aaafa6358037",
+    "status": "feasible",
+    "y": [
+      6,
+      118
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C03",
+    "id": "be175d19d859995e7d7f9b1454b34a83650c38d1794e0a553f1de1a3fe9e2aa1",
+    "symmetry": "ecc724b56a65161b114bb96b6d14446e742b2f83e4f0287a8409cd987fd9aae6",
+    "status": "optimal",
+    "y": [
+      5,
+      110
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN A1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C04",
+    "id": "1dc2d8edeacdaac91f2c42237e956fcd99a2562c13980ae5c709a47f3b0f973d",
+    "symmetry": "1dc2d8edeacdaac91f2c42237e956fcd99a2562c13980ae5c709a47f3b0f973d",
+    "status": "optimal",
+    "y": [
+      5,
+      97
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 B pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C05",
+    "id": "bd9b6086a788e4e1dfd34b9ce558f97853c00a04f056290a62e2665ef629002b",
+    "symmetry": "1dc2d8edeacdaac91f2c42237e956fcd99a2562c13980ae5c709a47f3b0f973d",
+    "status": "optimal",
+    "y": [
+      5,
+      97
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C06",
+    "id": "8d182a738a1c5d3cacc12972706c597e71ebe8b943aa33a1cc34aaafa6358037",
+    "symmetry": "8d182a738a1c5d3cacc12972706c597e71ebe8b943aa33a1cc34aaafa6358037",
+    "status": "optimal",
+    "y": [
+      6,
+      118
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C07",
+    "id": "63ccbd5b13d7ebb600229bf0e581ec520736ce3f329d9edfd1f603dda2240eda",
+    "symmetry": "ecc724b56a65161b114bb96b6d14446e742b2f83e4f0287a8409cd987fd9aae6",
+    "status": "optimal",
+    "y": [
+      5,
+      110
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN A1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C08",
+    "id": "c4ff54ac26fdd97f97fa9f1a93d5b03649509873b5f2043e08442a0dd1800317",
+    "symmetry": "8d182a738a1c5d3cacc12972706c597e71ebe8b943aa33a1cc34aaafa6358037",
+    "status": "optimal",
+    "y": [
+      6,
+      118
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI211",
+    "candidate": "AOI211_C09",
+    "id": "362afc2b8bfa6cc92b91dd9bf324acc9187f0b59e9ee2ceb716a006c922dd585",
+    "symmetry": "8d182a738a1c5d3cacc12972706c597e71ebe8b943aa33a1cc34aaafa6358037",
+    "status": "optimal",
+    "y": [
+      6,
+      118
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C00",
+    "id": "ec108e5e446c8b6560b0a2f2955849b57111a3e578234832e7229ebc1df183f4",
+    "symmetry": "38abc4531adf48e738023de768d9b74bded67a60ad9b7a17b827cd7de21c3527",
+    "status": "feasible",
+    "y": [
+      7,
+      164
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg2 B1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg2 B2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C01",
+    "id": "15d7ea4e605756fa96b65eee89b7c85a004af875879ac049a33f632ebc59be37",
+    "symmetry": "2bffe22c1a3febae8e2dbb96db36051e490be7c49d5189173ae8db5db9538146",
+    "status": "optimal",
+    "y": [
+      6,
+      143
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN B1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 ZN B2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C02",
+    "id": "d650153b3778e897523fca8ef739140db3f49d4712ebde2f8e5d88fa8cda4cad",
+    "symmetry": "38abc4531adf48e738023de768d9b74bded67a60ad9b7a17b827cd7de21c3527",
+    "status": "feasible",
+    "y": [
+      7,
+      182
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 B1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C03",
+    "id": "e1dc64ae1960c904d6d8a7f5ec5b514c8b44fbc192d4d6f65cd7662a19b72442",
+    "symmetry": "2bffe22c1a3febae8e2dbb96db36051e490be7c49d5189173ae8db5db9538146",
+    "status": "optimal",
+    "y": [
+      6,
+      143
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN A2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 B1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C04",
+    "id": "35897823639bf8961a3f66ff536fca0e826e4468d681d3c79b4d84633eee7e9e",
+    "symmetry": "38abc4531adf48e738023de768d9b74bded67a60ad9b7a17b827cd7de21c3527",
+    "status": "feasible",
+    "y": [
+      7,
+      155
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg2 B1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg2 B2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C05",
+    "id": "9d190a5e5a69d38ede15dc4a9c3dcaf278a7fc5769d05f3937e53e15368ef52b",
+    "symmetry": "2bffe22c1a3febae8e2dbb96db36051e490be7c49d5189173ae8db5db9538146",
+    "status": "optimal",
+    "y": [
+      6,
+      143
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN B1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 ZN B2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C06",
+    "id": "44462922d4fc4e2d55dbbc5de12d1944ca67f2f049c77c426fc454af309d3ca4",
+    "symmetry": "38abc4531adf48e738023de768d9b74bded67a60ad9b7a17b827cd7de21c3527",
+    "status": "feasible",
+    "y": [
+      7,
+      164
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 B1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C07",
+    "id": "661ec78409902040318b477298e54731ee6984e35d0b6c6bae0c0b4a84908457",
+    "symmetry": "2bffe22c1a3febae8e2dbb96db36051e490be7c49d5189173ae8db5db9538146",
+    "status": "optimal",
+    "y": [
+      6,
+      143
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN A2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 B1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C08",
+    "id": "4e2bd37846c9bd1542d63a15019a1d108025bcc1795f72f8c6e4a88324e4e2f5",
+    "symmetry": "38abc4531adf48e738023de768d9b74bded67a60ad9b7a17b827cd7de21c3527",
+    "status": "feasible",
+    "y": [
+      7,
+      151
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg2 B1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg2 B2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C09",
+    "id": "9e7243c24d5bc20500b863a0e1a425bbd1d36852854c5794353234135a9befc7",
+    "symmetry": "2bffe22c1a3febae8e2dbb96db36051e490be7c49d5189173ae8db5db9538146",
+    "status": "optimal",
+    "y": [
+      6,
+      143
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN B1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 ZN B2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C10",
+    "id": "b9cbeef2a7334e69da2b45aef4568af6eba58e96f5942b7e999f85407772d0fe",
+    "symmetry": "38abc4531adf48e738023de768d9b74bded67a60ad9b7a17b827cd7de21c3527",
+    "status": "feasible",
+    "y": [
+      7,
+      168
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 B1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C11",
+    "id": "19621495dc7af375b6aeb1f696bc94a5aa3a283ab69a4cb232ad63f571f6c4dc",
+    "symmetry": "2bffe22c1a3febae8e2dbb96db36051e490be7c49d5189173ae8db5db9538146",
+    "status": "feasible",
+    "y": [
+      7,
+      175
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN A2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 B1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C12",
+    "id": "33a079d7726af9f06c9a61d4ea491927bd38d27609ad553e3e392d45f5038fb1",
+    "symmetry": "38abc4531adf48e738023de768d9b74bded67a60ad9b7a17b827cd7de21c3527",
+    "status": "feasible",
+    "y": [
+      7,
+      164
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg2 B1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg2 B2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C13",
+    "id": "2bffe22c1a3febae8e2dbb96db36051e490be7c49d5189173ae8db5db9538146",
+    "symmetry": "2bffe22c1a3febae8e2dbb96db36051e490be7c49d5189173ae8db5db9538146",
+    "status": "optimal",
+    "y": [
+      6,
+      143
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN B1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 ZN B2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C14",
+    "id": "38abc4531adf48e738023de768d9b74bded67a60ad9b7a17b827cd7de21c3527",
+    "symmetry": "38abc4531adf48e738023de768d9b74bded67a60ad9b7a17b827cd7de21c3527",
+    "status": "feasible",
+    "y": [
+      7,
+      146
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 B1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 ZN C pg2 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C15",
+    "id": "974d6387aea752ce1a87ed1063c41e670c739ab90f13718e38cec573cd7dac91",
+    "symmetry": "2bffe22c1a3febae8e2dbb96db36051e490be7c49d5189173ae8db5db9538146",
+    "status": "optimal",
+    "y": [
+      6,
+      143
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN A2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 pg1 B1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 pg1 B2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg2 C pg1 VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C16",
+    "id": "64265ac8cd90ad3d032c6987f00364e263d1a7da4d9f94058490dbdf830786c8",
+    "symmetry": "3c32fd405d74ccf362f9f21557519c97b8b87e33cbf70b5694967c9e5ba4bb65",
+    "status": "feasible",
+    "y": [
+      7,
+      204
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN B1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 ZN B2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg1 C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C17",
+    "id": "100fcf3b361694712416b9f84e16bc229eeb7316490c132a5f8cf6bd7faf357e",
+    "symmetry": "3c32fd405d74ccf362f9f21557519c97b8b87e33cbf70b5694967c9e5ba4bb65",
+    "status": "feasible",
+    "y": [
+      7,
+      161
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 ZN A1 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 nb0_1 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN B1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 ZN B2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg1 C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C18",
+    "id": "3a3c4895808c45691513c00a10b6b500275fe674b3eceb61b89d7e228157fcc8",
+    "symmetry": "3c32fd405d74ccf362f9f21557519c97b8b87e33cbf70b5694967c9e5ba4bb65",
+    "status": "feasible",
+    "y": [
+      7,
+      169
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B1 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 nb1_1 B2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN B1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 ZN B2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg1 C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "AOI221",
+    "candidate": "AOI221_C19",
+    "id": "3c32fd405d74ccf362f9f21557519c97b8b87e33cbf70b5694967c9e5ba4bb65",
+    "symmetry": "3c32fd405d74ccf362f9f21557519c97b8b87e33cbf70b5694967c9e5ba4bb65",
+    "status": "feasible",
+    "y": [
+      7,
+      153
+    ],
+    "size": 10,
+    "devices": [
+      "MM0 nb0_1 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 nb0_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 nb1_1 B1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN B2 nb1_1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pg2 A1 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 pg2 A2 pg1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN B1 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM8 ZN B2 pg2 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM9 pg1 C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C00",
+    "id": "61b2ad0c5c51ababc8257df03561e5e1f48b9a5de2bdd629a4231f9de02e0b47",
+    "symmetry": "61b2ad0c5c51ababc8257df03561e5e1f48b9a5de2bdd629a4231f9de02e0b47",
+    "status": "optimal",
+    "y": [
+      5,
+      111
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ZN A1 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ng1 B ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ng2 C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pb0_1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A2 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C01",
+    "id": "88229363e2853d573cb98317de896a0f88e2aeaa91d2d9397dbcb01aab3671b6",
+    "symmetry": "61b2ad0c5c51ababc8257df03561e5e1f48b9a5de2bdd629a4231f9de02e0b47",
+    "status": "optimal",
+    "y": [
+      5,
+      111
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ZN A1 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ng1 B ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ng2 C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN A1 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pb0_1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C02",
+    "id": "d7db89e6a0a4250560aec790b58e60d2563126c788d30ae505c3ae4618203763",
+    "symmetry": "61b2ad0c5c51ababc8257df03561e5e1f48b9a5de2bdd629a4231f9de02e0b47",
+    "status": "optimal",
+    "y": [
+      5,
+      111
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ZN A1 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ng2 B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ng1 C ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pb0_1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A2 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C03",
+    "id": "69ca8330a89cf0367668fae23f64b1beb6666b276a935e31637fb4a1c4070d9b",
+    "symmetry": "61b2ad0c5c51ababc8257df03561e5e1f48b9a5de2bdd629a4231f9de02e0b47",
+    "status": "optimal",
+    "y": [
+      5,
+      111
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ZN A1 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ZN A2 ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ng2 B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ng1 C ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN A1 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pb0_1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C04",
+    "id": "23f1579b4b3b3d48dd4bf30885e63401105640214d60f7229b9baab893da33db",
+    "symmetry": "b3571c2210ee6d394de511da859a4a12ee51fff60d51c486257f60bf45731448",
+    "status": "optimal",
+    "y": [
+      6,
+      124
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ng1 A1 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ng1 A2 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ng2 C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pb0_1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A2 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C05",
+    "id": "2a6b204fec40648e53849804361940cfa93afe20255f4ec333c2c7d801680998",
+    "symmetry": "b3571c2210ee6d394de511da859a4a12ee51fff60d51c486257f60bf45731448",
+    "status": "optimal",
+    "y": [
+      6,
+      124
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ng1 A1 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ng1 A2 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ng2 C VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN A1 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pb0_1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C06",
+    "id": "b0cd44cdd6d6a878a93fe6b0a4ae47abc9edb9b3ac8381e971e7ea6a93bf30d9",
+    "symmetry": "de3acf775b0e85ffd24008de2e3edb0d8d4e1245b2ff5f318f3c734cabd5ce77",
+    "status": "optimal",
+    "y": [
+      5,
+      98
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ng2 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ng2 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ng1 C ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pb0_1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A2 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C07",
+    "id": "535f53b9132bf6b83298f7e335f4b8ae563a306b968977a3f8b38f900bcfc2e2",
+    "symmetry": "de3acf775b0e85ffd24008de2e3edb0d8d4e1245b2ff5f318f3c734cabd5ce77",
+    "status": "optimal",
+    "y": [
+      5,
+      98
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ng2 A1 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ng2 A2 VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ZN B ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ng1 C ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN A1 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pb0_1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C08",
+    "id": "b3571c2210ee6d394de511da859a4a12ee51fff60d51c486257f60bf45731448",
+    "symmetry": "b3571c2210ee6d394de511da859a4a12ee51fff60d51c486257f60bf45731448",
+    "status": "optimal",
+    "y": [
+      6,
+      122
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ng1 A1 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ng1 A2 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ng2 B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 pb0_1 A1 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 ZN A2 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  },
+  {
+    "family": "OAI211",
+    "candidate": "OAI211_C09",
+    "id": "2dfa16c68a44cc54fb025562670ee631bda8025be2ea72ae04add8318d59faf6",
+    "symmetry": "b3571c2210ee6d394de511da859a4a12ee51fff60d51c486257f60bf45731448",
+    "status": "optimal",
+    "y": [
+      6,
+      122
+    ],
+    "size": 8,
+    "devices": [
+      "MM0 ng1 A1 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM1 ng1 A2 ng2 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM2 ng2 B VSS VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM3 ZN C ng1 VSS nmos_rvt w=46.00n l=16n nfin=2",
+      "MM4 ZN A1 pb0_1 VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM5 pb0_1 A2 VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM6 ZN B VDD VDD pmos_rvt w=46.00n l=16n nfin=2",
+      "MM7 ZN C VDD VDD pmos_rvt w=46.00n l=16n nfin=2"
+    ]
+  }
+]
